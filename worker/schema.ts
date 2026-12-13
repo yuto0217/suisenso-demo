@@ -47,6 +47,16 @@ const statements = [
     ('sudomari', 'washitsu', 7500, '素泊まり', 'Room only',
       'お食事なしのプランです。チェックインは22:00までです。料金は2名で1室をご利用の場合の大人1名の料金で、日にちによって変わります。',
       'No meals. Check-in until 22:00. The price is per adult for two guests sharing a room and varies by date.', 30)`,
+  // 2026年12月13日（Yuto の指示）：プランの名前を「〇〇プラン」にし、飛騨牛のプランの名前から「郷土料理」を外した。宿の方が書き換えていない行だけを直す
+  `UPDATE plans SET name_ja = '女将手作りの郷土料理プラン', name_en = 'Homemade Local Cuisine Plan',
+    desc_ja = '1泊2食付きのプランです。名泉「聖の湯」と、女将が手作りする奥飛騨の郷土料理をお楽しみください。朝食は朴葉味噌です。料金は2名で1室をご利用の場合の大人1名の料金で、日にちによって変わります。',
+    desc_en = 'Dinner and breakfast. Our hot spring and the okami’s homemade Okuhida cuisine, with hoba miso for breakfast. The price is per adult for two guests sharing a room and varies by date.'
+    WHERE id = 'kyodo' AND name_ja = '女将手作りの郷土料理（1泊2食付き）'`,
+  `UPDATE plans SET name_ja = '飛騨牛の陶板焼きプラン', name_en = 'Hida Beef Hot-Plate Plan',
+    desc_ja = '1泊2食付きのプランです。女将手作りの郷土料理に、飛騨牛の陶板焼きが付きます。料金は2名で1室をご利用の場合の大人1名の料金で、日にちによって変わります。',
+    desc_en = 'Dinner and breakfast. The okami’s homemade local cuisine with Hida beef grilled on a ceramic plate. The price is per adult for two guests sharing a room and varies by date.'
+    WHERE id = 'hidagyu' AND name_ja = '飛騨牛の陶板焼と郷土料理（1泊2食付き）'`,
+  `UPDATE plans SET name_ja = '素泊まりプラン', name_en = 'Room Only Plan' WHERE id = 'sudomari' AND name_ja = '素泊まり'`,
 
   // お知らせ（写真は下の images テーブルに保存し、image_key にそのキーを入れる）
   `CREATE TABLE IF NOT EXISTS news (

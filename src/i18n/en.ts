@@ -42,9 +42,9 @@ export const en: Content = {
     more: 'Learn more',
   },
   home: {
-    title: ['In Fukuji Onsen, Okuhida,', 'a renowned spring and local cuisine.'],
-    lead: 'A guesthouse in Fukuji Onsen, part of the Okuhida Onsen villages in Takayama, Gifu. We welcome you with the free-flowing “Hijiri no Yu” hot spring and the okami’s homemade local cuisine.',
-    introHeading: 'A warm wooden hot spring guesthouse run by a family',
+    title: ['In Fukuji Onsen, Okuhida,', 'enjoy a renowned spring', 'and local cuisine.'],
+    lead: 'A guesthouse in Fukuji Onsen, part of the Okuhida Onsen villages in Takayama, Gifu. We welcome you with “Hijiri no Yu”, our indoor and open-air baths flowing with the water of Fukuji Onsen, long known as a spring of emperors, and the okami’s homemade Okuhida cuisine, such as salt-grilled char, Hida salmon and catfish sashimi, and mountain vegetable tempura.',
+    introHeading: 'Enjoy a renowned spring and local cuisine at our warm wooden family-run inn',
     cardsHeading: 'Discover Suisenso',
   },
   about: {
@@ -70,11 +70,11 @@ export const en: Content = {
     ],
     local: {
       heading: 'Fukuji Onsen, Okuhida',
-      lead: 'A quiet hot spring village in Okuhida Onsen, at the foot of the Northern Alps.',
+      lead: 'A morning market within walking distance, skiing and snowboarding in winter, and trips to sights such as the Shinhotaka Ropeway and Kamikochi. Enjoy Okuhida from your base in Fukuji Onsen.',
       items: [
         { title: 'Fukuji Onsen morning market', text: 'A 2–3 minute walk from the inn, with local vegetables and specialties.' },
-        { title: 'Skiing in winter', text: 'About 10 minutes by car to Hirayu Ski Area and 20 minutes to Honokidaira Ski Area.' },
-        { title: 'Shinhotaka Ropeway', text: 'See the Northern Alps up close. We can also help with trips to Kamikochi, Takayama and Shirakawa-go.' },
+        { title: 'Skiing and snowboarding', text: 'About 10 minutes by car to Hirayu Ski Area and 20 minutes to Honokidaira Ski Area.' },
+        { title: 'Many sights to visit', text: 'See the Northern Alps up close from the Shinhotaka Ropeway. Kamikochi, Hida-Takayama, Norikura, Shirakawa-go and the Hida Great Limestone Cave are also within reach.' },
       ],
     },
   },
