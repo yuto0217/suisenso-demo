@@ -42,9 +42,9 @@ export const en: Content = {
     more: 'Learn more',
   },
   home: {
-    title: ['In Fukuji Onsen, Okuhida,', 'enjoy a renowned spring', 'and local cuisine.'],
-    lead: 'A guesthouse in Fukuji Onsen, part of the Okuhida Onsen villages in Takayama, Gifu. Our indoor and open-air baths, “Hijiri no Yu”, flow with the water of Fukuji Onsen, long known as a spring of emperors. We welcome you with the okami’s homemade Okuhida cuisine, such as salt-grilled char, Hida salmon and catfish sashimi, and mountain vegetable tempura.',
-    introHeading: 'Enjoy a renowned spring and local cuisine at our warm wooden family-run inn',
+    title: ['In Fukuji Onsen, Okuhida,', 'savor a renowned spring and local cuisine'],
+    lead: 'A guesthouse in Fukuji Onsen, part of the Okuhida Onsen villages in Takayama, Gifu. Enjoy the water of Fukuji Onsen, long known as a spring of emperors.',
+    introHeading: 'Enjoy a renowned spring and local cuisine at our warm wooden inn',
     cardsHeading: 'Discover Suisenso',
   },
   about: {
@@ -70,7 +70,7 @@ export const en: Content = {
     ],
     local: {
       heading: 'Fukuji Onsen, Okuhida',
-      lead: 'A morning market within walking distance, skiing and snowboarding in winter, and trips to sights such as the Shinhotaka Ropeway and Kamikochi. Enjoy Okuhida from your base in Fukuji Onsen.',
+      lead: 'A morning market, skiing and snowboarding, the Shinhotaka Ropeway and Kamikochi. Enjoy Okuhida from Fukuji Onsen.',
       items: [
         { title: 'Fukuji Onsen morning market', text: 'A 2–3 minute walk from the inn, with local vegetables and specialties.' },
         { title: 'Skiing and snowboarding', text: 'About 10 minutes by car to Hirayu Ski Area and 20 minutes to Honokidaira Ski Area.' },

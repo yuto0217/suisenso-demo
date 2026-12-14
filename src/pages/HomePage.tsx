@@ -70,7 +70,7 @@ export function HomePage({ lang }: { lang: LangCode }) {
         <div className="absolute inset-x-0 bottom-0 -z-10 hidden h-1/2 bg-linear-to-t from-ink/70 to-transparent md:block" />
         <div className="on-dark mx-auto w-full max-w-7xl px-5 pt-20 pb-16 text-ink-foreground md:px-10 md:pb-28">
           <p className="kicker">{heroKicker(t)}</p>
-          <h1 className="mt-4 font-serif text-[min(2.1rem,7vw)] leading-snug font-medium tracking-[0.12em] md:text-6xl md:leading-[1.45]">
+          <h1 className="mt-4 font-serif text-[min(2.1rem,6.3vw)] leading-snug font-medium tracking-[0.12em] md:text-5xl lg:text-6xl md:leading-[1.45]">
             {t.home.title.map((line) => (
               <span key={line} className="block">
                 {line}
