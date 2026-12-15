@@ -10,110 +10,129 @@ export const en: Content = {
   demo: {
     notice: 'This website is a sample created for a proposal.',
   },
-  innName: 'Minshuku Suisenso',
+  innName: 'Hijiri no Yu Minshuku Suisenso',
   area: '',
   nav: {
     home: 'Home',
-    rooms: 'Rooms',
-    onsen: 'Hot Springs',
     cuisine: 'Dining',
-    facilities: 'Facilities',
+    rooms: 'Rooms',
     plans: 'Plans',
-    access: 'Access',
-    sightseeing: 'Sightseeing',
-    guide: 'Information',
-    news: 'News',
+    facilities: 'Facilities',
+    onsen: 'Hot springs',
+    sightseeing: 'Explore',
+    guide: 'Before booking',
+    access: 'Getting here',
+    faq: 'Q&A',
+    story: 'Concept',
+    news: 'Journal',
   },
   pages: {
-    rooms: { title: 'Rooms', lead: 'Eight Japanese-style rooms of 7.5 tatami mats, for 1–4 guests.' },
-    onsen: { title: 'Hot Springs', lead: 'Fukuji Onsen’s renowned “Hijiri no Yu”: free-flowing indoor and open-air baths.' },
-    cuisine: { title: 'Dining', lead: 'Okuhida home cooking, made by the okami (landlady).' },
-    facilities: { title: 'Facilities', lead: 'Our lobby with a wood stove, dining hall and baths.' },
+    cuisine: { title: 'Dining', lead: 'Okuhida home cooking made by the okami, served in our dining hall.' },
+    rooms: { title: 'Rooms', lead: 'Eight 7.5-tatami Japanese-style rooms for 1–4 guests.' },
     plans: { title: 'Plans', lead: '' },
-    access: { title: 'Access', lead: 'About 60 minutes from Takayama IC, 70 minutes from Matsumoto IC, or about 70 minutes by bus from JR Takayama Station.' },
-    sightseeing: { title: 'Sightseeing', lead: 'The Fukuji Onsen morning market, a foot bath, ski areas and more in Okuhida.' },
-    guide: { title: 'Information & FAQ', lead: 'Check-in and check-out, payment, driving in winter and more.' },
-    news: { title: 'News', lead: 'News from the inn.' },
+    facilities: { title: 'Facilities', lead: 'Our lobby with a wood stove, the dining hall and the baths.' },
+    onsen: { title: 'Hot springs', lead: 'Fukuji Onsen’s renowned “Hijiri no Yu”: free-flowing indoor and open-air baths for men and for women.' },
+    sightseeing: { title: 'Explore the area', lead: 'The Fukuji Onsen morning market, a footbath and ski slopes: Okuhida spots we often recommend.' },
+    guide: { title: 'Before booking', lead: 'A few things we would like you to know before you book, so your stay goes smoothly.' },
+    access: { title: 'Getting here', lead: 'About 60 minutes from Takayama IC or 70 minutes from Matsumoto IC. About 70 minutes by bus from JR Takayama Station.' },
+    faq: { title: 'Q&A', lead: 'Frequently asked questions. Please call us with anything else.' },
+    story: { title: 'Concept', lead: 'The story of a small family inn run by three of us in Fukuji Onsen, Okuhida.' },
+    news: { title: 'Journal', lead: 'News and seasonal notes from the inn.' },
   },
   ui: {
     menu: 'Menu',
     skip: 'Skip to content',
     reserveCta: 'Check availability',
     more: 'Learn more',
+    roomCta: 'Check this room',
+    call: 'Call',
   },
   home: {
-    title: ['In Fukuji Onsen, Okuhida,', 'savor a renowned spring and local cuisine'],
-    lead: 'A guesthouse in Fukuji Onsen, part of the Okuhida Onsen villages in Takayama, Gifu. Enjoy the water of Fukuji Onsen, long known as a spring of emperors.',
-    introHeading: 'Enjoy a renowned spring and local cuisine at our warm wooden inn',
-    cardsHeading: 'Discover Suisenso',
-  },
-  about: {
-    sections: [
-      {
-        title: 'Gaze at the mountains and stars from the “Hijiri no Yu” open-air bath',
-        body: [
-          'Our baths use Fukuji Onsen’s renowned “Hijiri no Yu” spring, free-flowing from the source. There are indoor and open-air baths for both men and women, and from the open-air bath you can see the Okuhida mountains and the starry sky.',
-        ],
-      },
-      {
-        title: 'Taste Okuhida home cooking made by the okami',
-        body: [
-          'Dinner is Okuhida local cuisine homemade by the okami, served in the dining hall: salt-grilled char, Hida salmon, wild mountain vegetable tempura and more, changing with the seasons. For breakfast, enjoy our signature hoba miso.',
-        ],
-      },
-      {
-        title: 'Relax in a wooden inn with a wood stove',
-        body: [
-          'The building is full of wood, and the lobby has a red wood-burning stove. It is a small inn run by a family of three, encouraged by guests who tell us they want to come back.',
-        ],
-      },
-    ],
-    local: {
+    title: ['Fine hot springs and', 'local cooking in Okuhida.'],
+    message: {
+      heading: 'A family-run hot spring inn\nwith a wood stove',
+      body: [
+        'Suisenso is a guesthouse in Fukuji Onsen, part of the Okuhida Onsen villages in Takayama, Gifu. Fukuji Onsen has long been known as a fine hot spring, and you can enjoy its water in our free-flowing indoor and open-air baths, “Hijiri no Yu.”',
+        'Dinner is Okuhida home cooking made by the okami. We are a small inn run by a family of three, and we welcome every guest hoping to hear “we’d like to come again.”',
+      ],
+      signature: '',
+    },
+    cards: {
+      cuisine: 'Salt-grilled char and mountain vegetable tempura, made by the okami.',
+      onsen: '“Hijiri no Yu”: free-flowing indoor and open-air baths for men and for women.',
+      rooms: 'Eight 7.5-tatami Japanese-style rooms for 1–4 guests.',
+      facilities: 'A red wood stove in our lobby, built with plenty of wood.',
+      sightseeing: 'The morning market and a footbath are a short walk away. Hirayu ski area is about 10 minutes by car.',
+      guide: 'Shared baths and toilets, cash only, and more. Please read before booking.',
+      access: 'About 60 minutes from Takayama IC. Pick-up from the Fukuji Onsen-guchi bus stop.',
+      story: 'The story of a small family inn run by three of us in Fukuji Onsen, Okuhida.',
+    },
+    location: {
       heading: 'Fukuji Onsen, Okuhida',
-      lead: 'A morning market, skiing and snowboarding, the Shinhotaka Ropeway and Kamikochi. Enjoy Okuhida from Fukuji Onsen.',
-      items: [
-        { title: 'Fukuji Onsen morning market', text: 'A 2–3 minute walk from the inn, with local vegetables and specialties.' },
-        { title: 'Skiing and snowboarding', text: 'About 10 minutes by car to Hirayu Ski Area and 20 minutes to Honokidaira Ski Area.' },
-        { title: 'To the Northern Alps and Hida’s famous sights', text: 'See the Northern Alps up close from the Shinhotaka Ropeway. Kamikochi, Hida-Takayama, Norikura, Shirakawa-go and the Hida Great Limestone Cave are also within reach.' },
+      rows: [
+        { label: 'From Takayama IC (car)', value: 'About 60 min' },
+        { label: 'From JR Takayama Station (bus)', value: 'About 70 min' },
+        { label: 'To the Fukuji Onsen morning market', value: '2–3 min walk' },
       ],
     },
   },
+  story: {
+    chapters: [
+      {
+        title: 'The long-known water of Fukuji Onsen',
+        body: ['Fukuji Onsen has long been known as a fine hot spring. At Suisenso you can enjoy its water in our free-flowing indoor and open-air baths, “Hijiri no Yu.”'],
+      },
+      {
+        title: 'Mountains and stars from the open-air bath',
+        body: ['There are indoor and open-air baths for men and for women. From the open-air bath, you can see the Okuhida mountains and the starry sky.'],
+      },
+      {
+        title: 'Home cooking by the okami',
+        body: ['Dinner is Okuhida home cooking made by the okami: salt-grilled char, Hida salmon, mountain vegetable tempura and more, changing with the seasons and served in our dining hall. For breakfast, try our hoba miso.'],
+      },
+      {
+        title: 'A family inn with a wood stove',
+        body: ['The house is built with plenty of wood, and there is a red wood stove in the lobby. We are a small inn run by a family of three, and we welcome every guest hoping to hear “we’d like to come again.”'],
+      },
+    ],
+  },
+
   rooms: {
     labels: { size: 'Size', beds: 'Bedding', capacity: 'Capacity', view: 'View', facilities: 'Facilities' },
     priceFrom: 'From {price} per adult',
     items: [
       {
         type: 'washitsu',
-        name: 'Japanese-style room (7.5 tatami)',
-        text: 'All eight rooms are Japanese-style rooms of 7.5 tatami mats.',
-        size: '7.5 tatami mats',
+        name: '7.5-tatami Japanese-style room',
+        text: 'All eight rooms are 7.5-tatami Japanese-style rooms, for 1–4 guests.',
+        size: '7.5 tatami',
         beds: '',
         capacity: '1–4 guests',
         view: '',
-        facilities: ['Air conditioning and heating', 'TV (BS)', 'Free Wi-Fi', 'Shared bath, toilet and washbasin'],
+        facilities: ['Heating and cooling', 'TV (BS)', 'Free Wi-Fi', 'Shared bath, toilet and washbasin'],
       },
     ],
     amenities: {
-      heading: 'Please note',
-      items: ['Rooms have no refrigerator. Please bring a cooler box if you need one', 'Please contact us about other amenities'],
+      heading: 'About the rooms',
+      items: ['There is no refrigerator in the rooms. Please bring a cooler box if you need one', 'Baths, toilets and washbasins are shared'],
     },
   },
   onsen: {
     baths: [
       {
-        name: 'Open-air baths (men / women)',
-        hours: '15:00–7:30 next morning',
-        text: 'Open-air baths with views of the Okuhida mountains and the starry sky. Note: in winter the spring water may be lukewarm.',
+        name: 'Open-air baths (one each for men and women)',
+        hours: '15:00 – 7:30 next morning',
+        text: 'Open-air baths where you can look out at the Okuhida mountains and the starry sky. In winter the water may be lukewarm.',
       },
       {
-        name: 'Indoor baths (men / women)',
-        hours: '15:00–7:30 next morning',
-        text: 'Indoor baths with free-flowing “Hijiri no Yu” spring water.',
+        name: 'Indoor baths (one each for men and women)',
+        hours: '15:00 – 7:30 next morning',
+        text: 'Indoor baths using the renowned “Hijiri no Yu” water, free-flowing from the source.',
       },
       {
-        name: 'Foot bath “Yadori-yu”',
+        name: 'Footbath “Yadoriyu”',
         hours: '',
-        text: 'A foot bath a one-minute walk from the inn, free for our guests.',
+        text: 'A footbath one minute’s walk from the inn, free for our guests.',
       },
     ],
     spring: {
@@ -126,45 +145,51 @@ export const en: Content = {
     },
     rules: {
       heading: 'Bathing',
-      items: ['Bathing hours are from 15:00 to 7:30 the next morning', 'In winter the spring temperature drops and the open-air bath may be lukewarm'],
+      items: ['Bathing hours are from 15:00 to 7:30 the next morning', 'In winter the source cools and the open-air baths may be lukewarm'],
     },
   },
   cuisine: {
+    promises: [
+      'Everything is made by the okami',
+      'We serve Okuhida home cooking',
+      'Hoba miso for breakfast',
+      'Please tell us about food allergies before booking',
+    ],
     meals: [
       {
         name: 'Dinner',
         style: 'In the dining hall',
         time: '',
-        text: 'Okuhida local cuisine homemade by the okami: salt-grilled char, Hida salmon, catfish sashimi, wild mountain vegetable tempura and more, changing with the seasons. A plan with Hida beef grilled on a ceramic plate is also available.',
+        text: 'Okuhida home cooking by the okami: salt-grilled char, Hida salmon, catfish sashimi, mountain vegetable tempura and more, changing with the seasons. There is also a plan with Hida beef grilled on a ceramic plate.',
       },
       {
         name: 'Breakfast',
         style: 'In the dining hall',
         time: '',
-        text: 'Breakfast with our signature hoba miso (miso grilled on a magnolia leaf).',
+        text: 'Breakfast with our specialty, hoba miso.',
       },
     ],
     menu: {
-      heading: 'Okuhida local cuisine',
+      heading: 'Okuhida home cooking',
       note: 'The menu changes with the seasons.',
-      items: ['Salt-grilled char', 'Hida salmon and catfish sashimi', 'Wild mountain vegetable tempura', 'Hoba miso (breakfast)', 'Hida beef on a ceramic plate (depending on the plan)'],
+      items: ['Salt-grilled char', 'Hida salmon and catfish sashimi', 'Mountain vegetable tempura', 'Hoba miso (breakfast)', 'Hida beef on a ceramic plate (some plans)'],
     },
     allergy: {
       heading: 'Food allergies',
-      text: 'Please contact us before booking about food allergies.',
+      text: 'Please contact us about food allergies before booking.',
     },
   },
   facilities: {
     items: [
-      { name: 'Lobby', hours: '', text: 'A wooden lobby with a red wood-burning stove.' },
+      { name: 'Lobby', hours: '', text: 'A lobby built with plenty of wood, with a red wood stove.' },
       { name: 'Dining hall', hours: '', text: 'Dinner and breakfast are served in the dining hall.' },
-      { name: 'Baths', hours: '15:00–7:30', text: 'Indoor and open-air baths for men and women. See “Hot Springs” for details.' },
+      { name: 'Baths', hours: '15:00 – 7:30 next morning', text: 'Indoor and open-air baths for men and for women. See “Hot springs” for details.' },
     ],
   },
   plans: {
-    note: 'Prices are the lowest rate per adult per night for two guests sharing a room, including tax. They vary by date.',
+    note: 'Prices are the lowest rate per adult per night for two sharing a room, tax included. They vary by date.',
     perPerson: 'Per adult',
-    empty: 'No plans are available at the moment.',
+    empty: 'No plans are currently available.',
     book: 'Book this plan',
   },
   access: {
@@ -172,32 +197,32 @@ export const en: Content = {
     map: 'Map',
     mapQuery: '岐阜県高山市奥飛騨温泉郷福地703',
     routes: [
-      { label: 'By car', value: 'About 60 minutes from Takayama IC (Chubu-Jukan Expressway), or about 70 minutes from Matsumoto IC (Nagano Expressway).' },
-      { label: 'By bus', value: 'About 70 minutes from JR Takayama Station on a bus bound for Shinhotaka Ropeway. Get off at “Fukuji Onsen”.' },
-      { label: 'Highway bus', value: 'Highway buses run from Tokyo (Shinjuku) to Hirayu Onsen and from Nagoya to Takayama.' },
+      { label: 'By car', value: 'About 60 minutes from Takayama IC (Chubu-Jukan Expressway) or 70 minutes from Matsumoto IC (Nagano Expressway).' },
+      { label: 'By bus', value: 'About 70 minutes from JR Takayama Station on the bus to Shin-Hotaka Ropeway. Get off at “Fukuji Onsen.”' },
+      { label: 'By highway bus', value: 'Highway buses run from Tokyo (Shinjuku) to Hirayu Onsen and from Nagoya to Takayama.' },
     ],
-    parking: { heading: 'Parking', text: 'Free parking. Note: in winter, snow tires or chains are required.' },
+    parking: { heading: 'Parking', text: 'Free parking. In winter, studless tires or chains are required.' },
     shuttle: {
       heading: 'Pick-up',
-      text: 'Pick-up is available from the “Fukuji Onsen-guchi” bus stop (reservation required; please ask about the conditions).',
+      text: 'We offer pick-up from the Fukuji Onsen-guchi bus stop (reservation required; please ask about conditions).',
     },
   },
   sightseeing: {
     spots: [
+      { name: 'Fukuji Onsen morning market', distance: '2–3 min walk', text: 'A morning market with Okuhida vegetables and local products.' },
+      { name: 'Footbath “Yadoriyu”', distance: '1 min walk', text: 'Free for our guests.' },
       { name: 'Mt. Fukuji trailhead', distance: '2 min walk', text: 'The trailhead is 80 m from the inn.' },
-      { name: 'Fukuji Onsen morning market', distance: '2–3 min walk', text: 'A morning market with Okuhida vegetables and specialties.' },
-      { name: 'Foot bath “Yadori-yu”', distance: '1 min walk', text: 'Free for our guests.' },
       { name: 'Hirayu Ski Area', distance: 'About 10 min by car', text: '' },
       { name: 'Honokidaira Ski Area', distance: 'About 20 min by car', text: '' },
-      { name: 'Shinhotaka Ropeway', distance: '', text: 'See the Northern Alps up close.' },
+      { name: 'Shin-Hotaka Ropeway', distance: '', text: 'See the Northern Alps up close.' },
     ],
     course: {
-      heading: 'Places to visit in Okuhida',
-      lead: 'Places we recommend from the inn.',
+      heading: 'Trips around Okuhida',
+      lead: 'Places we often recommend.',
       steps: [
-        { time: 'Morning', title: 'Fukuji Onsen morning market', text: 'A 2–3 minute walk, before or after breakfast.' },
-        { time: 'Daytime', title: 'Shinhotaka Ropeway and Kamikochi', text: 'To see the Northern Alps.' },
-        { time: 'Daytime', title: 'Takayama and Shirakawa-go', text: 'Old streets and thatched farmhouses.' },
+        { time: 'Morning', title: 'Fukuji Onsen morning market', text: 'A 2–3 minute walk. Go before or after breakfast.' },
+        { time: 'Daytime', title: 'Shin-Hotaka Ropeway and Kamikochi', text: 'To see the Northern Alps.' },
+        { time: 'Daytime', title: 'Hida-Takayama and Shirakawa-go', text: 'Old streets and a village of thatched farmhouses.' },
         { time: 'Winter', title: 'Hirayu and Honokidaira ski areas', text: 'About 10–20 minutes by car.' },
       ],
     },
@@ -206,10 +231,10 @@ export const en: Content = {
     info: {
       heading: 'Information',
       items: [
-        { label: 'Check-in', value: 'From 15:00 (by 18:00 with dinner, by 22:00 for room only)' },
+        { label: 'Check-in', value: 'From 15:00 (by 18:00 with meals, by 22:00 room only)' },
         { label: 'Check-out', value: 'By 10:00' },
         { label: 'Payment', value: 'Pay at the inn (cash only)' },
-        { label: 'Driving in winter', value: 'Snow tires or chains are required' },
+        { label: 'Driving in winter', value: 'Studless tires or chains are required' },
         { label: 'Private use', value: 'Please ask about booking the whole inn for a group' },
       ],
     },
@@ -218,19 +243,39 @@ export const en: Content = {
       items: [],
       note: 'Please contact us about the cancellation policy.',
     },
-    faq: {
-      heading: 'FAQ',
-      items: [
-        { q: 'Do rooms have a toilet?', a: 'Baths, toilets and washbasins are shared.' },
-        { q: 'Is there a refrigerator in the room?', a: 'No. Please bring a cooler box if you need one.' },
-        { q: 'Can I stay alone?', a: 'Yes. We have a plan for solo travelers (dinner and breakfast).' },
-        { q: 'Can I pay by credit card?', a: 'We accept cash only.' },
-        { q: 'Can I drive there in winter?', a: 'Snow tires or chains are required. You can also use our pick-up from the “Fukuji Onsen-guchi” bus stop (reservation required).' },
-      ],
-    },
+    before: [
+      { title: 'Baths, toilets and washbasins are shared', text: 'Rooms have no toilet or washbasin.' },
+      { title: 'No refrigerator in the rooms', text: 'Please bring a cooler box if you need one.' },
+      { title: 'Cash only', text: 'Credit cards are not accepted.' },
+      { title: 'The open-air baths are lukewarm in winter', text: 'In winter the source cools and the open-air baths may be lukewarm. Baths are open until 7:30 the next morning.' },
+    ],
+  },
+  faq: {
+    groups: [
+      {
+        heading: 'Stays and rates',
+        items: [
+          { q: 'Can I stay alone?', a: 'Yes. We have a solo travel plan (with dinner and breakfast).' },
+          { q: 'Can I pay by credit card?', a: 'We accept cash only.' },
+        ],
+      },
+      {
+        heading: 'Rooms',
+        items: [
+          { q: 'Is there a toilet in the room?', a: 'Baths, toilets and washbasins are shared.' },
+          { q: 'Is there a refrigerator in the room?', a: 'No. Please bring a cooler box if you need one.' },
+        ],
+      },
+      {
+        heading: 'Getting here',
+        items: [
+          { q: 'Can I drive in winter?', a: 'Studless tires or chains are required. You can also use our pick-up from the Fukuji Onsen-guchi bus stop (reservation required).' },
+        ],
+      },
+    ],
   },
   reserve: {
-    heading: 'Reservations & Inquiries',
+    heading: 'Reservations & inquiries',
     lead: 'You can also book or ask questions by phone.',
     phoneLabel: 'Phone',
     phone: '+81-578-89-2565',
@@ -240,6 +285,7 @@ export const en: Content = {
   },
   news: {
     heading: 'News',
+    lead: 'News and seasonal notes from the inn.',
     more: 'All news',
     empty: 'No news yet.',
     back: 'Back to home',
