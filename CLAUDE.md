@@ -25,6 +25,7 @@ npm run cf-typegen  # wrangler.jsonc のバインディングから worker-confi
   - `assets.not_found_handling: "single-page-application"` で SPA のフォールバック
   - `/api/*` は `run_worker_first` で常に Worker が処理する
 - データ：Cloudflare D1（バインディング `DB`）。無料プランの D1 は10個までのため、見本サイトは1つの D1（`yokohamaya-demo-db`、ID は `wrangler.jsonc`）を共有し、テーブル名の頭に `DB_PREFIX`（`suisenso`、`wrangler.jsonc` の `vars`）を付けて宿ごとに分ける（`worker/db.ts` が SQL のテーブル名を置き換える。Yuto の指示、2026年12月5日）。本番にするときは宿専用の D1 を作って `database_id` を書き換え、`DB_PREFIX` を空にする。写真も D1 の `images` テーブルに入れる（R2 はアカウントで有効にする手続きが要るため使わない）
+- 見本サイトが開かれたかの記録（営業用）：画面（`src/visits.ts`）がページを開くたびに `POST /api/visit`（`worker/visits.ts`）へ送り、全見本で共有の D1（`yokohamaya-demo-db`、バインディング `VISITS_DB`）の `site_visits` テーブル（`site` 列で見本を分ける）に記録する。同じ端末の30分ぶりのアクセスごとに Yuto へ通知メール（`SEND_EMAIL`、info@sitecreate-web.com から）。`?me=1` を付けて開いたブラウザは記録しない（`?me=0` で戻す）。`?from=letter` などで入口を記録する。ロボット（JavaScript を動かさないもの、UA にbot などを含むもの、自動操作のブラウザ）は記録しない。本番サイトにするときは `src/visits.ts`・`worker/visits.ts`・`main.tsx` の `trackVisits`・`worker/index.ts` の `/api/visit`・`wrangler.jsonc` の `VISITS_DB` と `send_email` を外す
 - 設定は Cloudflare 公式テンプレート（`npm create cloudflare -- --framework=react`）に準拠。バージョンを上げるときは各公式ドキュメントを確認する
 - リポジトリ名と Worker 名（`wrangler.jsonc` の `name`）は `suisenso-demo`（ほかの見本とそろえて `-demo` を付けた）。D1 は見本どうしで共有（`yokohamaya-demo-db`、テーブル名の接頭辞は `suisenso_`）
 - 本番は GitHub の main に入ったものを Cloudflare Workers Builds が自動でデプロイする
