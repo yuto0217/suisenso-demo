@@ -283,6 +283,23 @@ export const en: Content = {
     online: 'Check availability online',
     onlineNote: 'This is a sample site. Bookings made here are not sent to the inn.',
   },
+  variants: {
+    a: {
+      hero: ['Gaze at the Okuhida peaks,', 'soak in fine hot springs.'],
+      concept: 'A small inn run by a family of three in Fukuji Onsen, Okuhida. Enjoy the “Hijiri no Yu” hot spring and home-style local cooking by the okami.',
+      points: [
+        { title: '“Hijiri no Yu” hot spring', body: 'Free-flowing indoor and open-air baths for men and women.' },
+        { title: 'Local cooking by the okami', body: 'Salt-grilled char, wild vegetable tempura and other seasonal dishes.' },
+        { title: 'A lobby with a wood stove', body: 'A wooden lobby warmed by a red wood-burning stove.' },
+      ],
+    },
+    b: {
+      hero: 'At Fukuji Onsen',
+      intro:
+        'In Fukuji Onsen, part of the Okuhida Onsen villages, is a small inn run by a family. Enjoy water long known as “the emperor’s spring” in free-flowing indoor and open-air baths. In the evening, the okami serves home-style local cooking.',
+      closing: 'Spend an Okuhida night in the warmth of the wood stove.',
+    },
+  },
   news: {
     heading: 'News',
     lead: 'News and seasonal notes from the inn.',
